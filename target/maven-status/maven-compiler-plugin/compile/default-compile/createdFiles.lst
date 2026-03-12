@@ -1,0 +1,5 @@
+com\klef\fsad\exam\model\SupplierOrder.class
+com\klef\fsad\exam\controller\SupplierOrderController.class
+com\klef\fsad\exam\ExamApplication.class
+com\klef\fsad\exam\repository\SupplierOrderRepository.class
+com\klef\fsad\exam\service\SupplierOrderService.class
